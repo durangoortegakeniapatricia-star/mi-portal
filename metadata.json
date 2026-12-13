@@ -1,0 +1,6 @@
+{
+  "name": "Mi Portal",
+  "description": "Portal privado con registro de usuarios, inicio de sesión seguro y panel personal con PostgreSQL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,9 @@
-<div align="center">
+# Mi Portal
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Portal web privado con registro de usuarios, inicio de sesión, cierre de sesión y panel personal conectado a PostgreSQL de Neon.
 
-  <h1>Built with AI Studio</h2>
+## Publicación rápida en Vercel
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+1. Sube este proyecto a un repositorio de GitHub.
+2. Importa el repositorio en [Vercel](https://vercel.com) (Vercel detectará `vercel.json` y `api/index.ts` automáticamente).
+3. En **Project Settings → Environment Variables**, agrega `DATABASE_URL` con tu cadena de conexión de Neon PostgreSQL y despliega.
